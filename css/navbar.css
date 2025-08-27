@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Oswald:wght@200..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Ubuntu", sans-serif;
+}
+
+body {
+    background-color: #151515;
+}
+
+.header {
+    height: 50px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 10px;
+}
+
+.logo-container {
+    flex: 2;
+    margin-left: 60px;
+    margin-right: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    color: rgb(255, 77, 0);
+    cursor: pointer;
+}
+
+.menu-container {
+    flex: 6;
+    margin-right: 20px;
+}
+
+.menu-list {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu-list-item {
+    cursor: pointer;
+    transition-duration: .5s;
+    transition-timing-function: ease-in-out;
+}
+
+.menu-list-item:hover {
+    color: rgb(170, 52, 2);
+    transform: scale(1.2);
+    margin: 0 5px;
+}
+
+.menu-list-item.home {
+    font-weight: 700;
+}
+
+.profile-container {
+    flex: 3;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.profile-container img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.profile-container div {
+    font-family: "Josefin Sans", sans-serif;
+    cursor: pointer;
+}
+
+.profile-container i {
+    cursor: pointer;
+}
+
+.toggle {
+    width: 40px;
+    height: 20px;
+    background-color: white;
+    border-radius: 20px;
+    margin-left: 10px;
+    color: rgb(255, 77, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+
+
+.toggle-dot {
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    background-color: rgb(255, 166, 0);
+    position: absolute;
+    right: 1px;
+    margin-bottom: .2px;
+    transition-duration: .2s;
+    transition-timing-function: ease-out;
+}
+
+
+.sidebar-container {
+    width: 50px;
+    height: 100%;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    padding-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.sidebar {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    font-size: 18px;
+}
+
+.sidebar i {
+    cursor: pointer;
+    transition-duration: .5s;
+}
+
+.sidebar i:hover {
+    transform: scale(1.2);
+    color: rgb(255, 77, 0);
+}
+
+.sidebar :first-child {
+    color: rgb(255, 77, 0);
+}
+.search-box{
+    width: 400px;
+    height: 50px;
+    background-color: white;
+    border-radius: 30px;
+    font-size: 25px;
+    color: rgb(255, 77, 0);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    top: 10%;
+    left: 32%;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .25s ease;
+    z-index: 10;
+}
+.search-box i {
+    cursor: pointer;
+}
+ /* .search-box {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s ease;
+} */
+.search-text{
+    width: 300px;
+    height: 30px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.search-box.visible{
+  opacity: 1;
+  pointer-events: auto;
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s ease;
+  z-index: 5;
+}
+
+.overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ---dark mood---- */
+
+
+.toggle-dot.active {
+    position: absolute;
+    translate:-20px ;
+    background-color: rgb(255, 0, 0);
+}
+.toggle.active {
+    background-color: black;
+    color: rgb(255, 166, 0);
+}
+body.active  {
+    background-color: #ffffff;
+}
+.header.active  {
+    background-color: rgb(200, 200, 200);
+    color: black;
+}
+.sidebar-container.active  {
+    background-color: rgb(200, 200, 200);
+}
+.sidebar.active {
+    color: black;
+}
